@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="mr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>आर्थिक विवरणपत्र | सन २०२४–२५</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Inline only for column sizing (same as EN) -->
+    <style>
+        .report-table {
+            width: 100%;
+            table-layout: fixed;
+        }
+
+        .report-table th:nth-child(1),
+        .report-table td:nth-child(1),
+        .report-table th:nth-child(3),
+        .report-table td:nth-child(3) {
+            width: 38%;
+        }
+
+        .report-table th:nth-child(2),
+        .report-table td:nth-child(2),
+        .report-table th:nth-child(4),
+        .report-table td:nth-child(4) {
+            width: 12%;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .report-table td {
+            word-break: break-word;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <!-- ================= TABS ================= -->
+    <section class="report-tabs">
+        <div class="container text-center">
+            <button class="tab-btn active" data-tab="balancesheet">ताळेबंद</button>
+            <button class="tab-btn" data-tab="pl">नफा व तोटा खाते</button>
+        </div>
+    </section>
+
+    <!-- ================= CONTENT ================= -->
+    <section class="report-content-wrapper">
+        <div class="container">
+
+            <!-- ========================================================= -->
+            <!-- ================= BALANCE SHEET ========================= -->
+            <!-- ========================================================= -->
+            <div class="report-section active" id="balancesheet">
+                <h3>ताळेबंद</h3>
+                <p><strong>दि. ३१/०३/२०२५ रोजी</strong></p>
+
+                <!-- PDF संदर्भ: पृष्ठ २०–२३ -->
+
+                <table class="report-table">
+                    <thead>
+                        <tr>
+                            <th>देणी</th>
+                            <th>रक्कम (₹)</th>
+                            <th>मालमत्ता</th>
+                            <th>रक्कम (₹)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>अधिकृत भागभांडवल</td>
+                            <td>17,00,00,000.00</td>
+                            <td>रोख शिल्लक</td>
+                            <td>5,14,459.81</td>
+                        </tr>
+                        <tr>
+                            <td>भरलेले भागभांडवल</td>
+                            <td>5,82,72,870.00</td>
+                            <td>बँक चालू खाते</td>
+                            <td>4,26,405.46</td>
+                        </tr>
+                        <tr>
+                            <td>राखीव निधी</td>
+                            <td>6,08,57,878.00</td>
+                            <td>इतर बँक शिल्लक</td>
+                            <td>36,841.25</td>
+                        </tr>
+                        <tr>
+                            <td>इतर निधी</td>
+                            <td>4,04,20,137.06</td>
+                            <td>भागभांडवल गुंतवणूक</td>
+                            <td>2,50,01,500.00</td>
+                        </tr>
+                        <tr>
+                            <td>सभासद ठेवी</td>
+                            <td>83,22,18,080.00</td>
+                            <td>जिल्हा मध्यवर्ती बँक राखीव निधी गुंतवणूक</td>
+                            <td>20,23,49,797.73</td>
+                        </tr>
+                        <tr>
+                            <td>बँक कर्ज (कॅश क्रेडिट)</td>
+                            <td>8,29,77,176.79</td>
+                            <td>सभासद व कर्मचारी कर्जे</td>
+                            <td>88,11,18,448.00</td>
+                        </tr>
+                        <tr>
+                            <td>इतर देणी</td>
+                            <td>70,91,158.91</td>
+                            <td>स्थिर मालमत्ता</td>
+                            <td>3,56,293.77</td>
+                        </tr>
+                        <tr class="table-total">
+                            <th>एकूण</th>
+                            <th>1,07,47,46,141.85</th>
+                            <th>एकूण</th>
+                            <th>1,07,47,46,141.85</th>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- ========================================================= -->
+            <!-- ================= PROFIT & LOSS ========================= -->
+            <!-- ========================================================= -->
+            <div class="report-section" id="pl">
+                <h3>नफा व तोटा खाते</h3>
+                <p><strong>दि. ०१/०४/२०२४ ते ३१/०३/२०२५</strong></p>
+
+                <!-- PDF संदर्भ: पृष्ठ २४–२७ -->
+
+                <table class="report-table">
+                    <thead>
+                        <tr>
+                            <th>खर्च</th>
+                            <th>रक्कम (₹)</th>
+                            <th>उत्पन्न</th>
+                            <th>रक्कम (₹)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ठेवींवरील व्याज</td>
+                            <td>3,86,08,415.00</td>
+                            <td>सभासद कर्जावरील व्याज</td>
+                            <td>7,00,52,827.52</td>
+                        </tr>
+                        <tr>
+                            <td>बँक कॅश क्रेडिटवरील व्याज</td>
+                            <td>59,78,701.00</td>
+                            <td>गुंतवणुकीवरील व्याज</td>
+                            <td>1,34,39,325.00</td>
+                        </tr>
+                        <tr>
+                            <td>कर्मचारी वेतन</td>
+                            <td>69,51,129.00</td>
+                            <td>बँक लाभांश</td>
+                            <td>25,00,000.00</td>
+                        </tr>
+                        <tr>
+                            <td>कार्यालयीन खर्च</td>
+                            <td>93,660.00</td>
+                            <td>इतर उत्पन्न</td>
+                            <td>20,020.00</td>
+                        </tr>
+                        <tr class="table-total">
+                            <th>एकूण खर्च</th>
+                            <th>8,26,16,163.82</th>
+                            <th>एकूण उत्पन्न</th>
+                            <th>8,85,00,256.52</th>
+                        </tr>
+                        <tr class="table-total">
+                            <th colspan="3">निव्वळ नफा</th>
+                            <th>58,84,092.70</th>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="footer"></div>
+
+    <script src="../js/report-tabs.js"></script>
+    <script src="../js/include.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

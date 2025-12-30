@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Financial Statements | FY 2024–25</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ===== Finance Tables: Proper Column Sizing ===== */
+        .report-table {
+            width: 100%;
+            table-layout: fixed;
+            /* IMPORTANT */
+        }
+
+        /* Text columns (Liabilities + Assets) */
+        .report-table th:nth-child(1),
+        .report-table td:nth-child(1),
+        .report-table th:nth-child(3),
+        .report-table td:nth-child(3) {
+            width: 38%;
+        }
+
+        /* Amount columns (both small) */
+        .report-table th:nth-child(2),
+        .report-table td:nth-child(2),
+        .report-table th:nth-child(4),
+        .report-table td:nth-child(4) {
+            width: 12%;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        /* Prevent ugly wrapping */
+        .report-table td {
+            word-break: break-word;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <!-- ================= TABS ================= -->
+    <section class="report-tabs">
+        <div class="container text-center">
+            <button class="tab-btn active" data-tab="balancesheet">Balance Sheet</button>
+            <button class="tab-btn" data-tab="pl">Profit & Loss Account</button>
+        </div>
+    </section>
+
+    <!-- ================= CONTENT ================= -->
+    <section class="report-content-wrapper">
+        <div class="container">
+
+            <!-- ========================================================= -->
+            <!-- ================= BALANCE SHEET ========================= -->
+            <!-- ========================================================= -->
+            <div class="report-section active" id="balancesheet">
+                <h3>Balance Sheet</h3>
+                <p><strong>As on 31/03/2025</strong></p>
+
+                <!-- PDF Ref: Pages 20–23 -->
+
+                <table class="report-table">
+                    <thead>
+                        <tr>
+                            <th>Liabilities</th>
+                            <th>Amount (₹)</th>
+                            <th>Assets</th>
+                            <th>Amount (₹)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Authorised Share Capital</td>
+                            <td>17,00,00,000.00</td>
+                            <td>Cash Balance</td>
+                            <td>5,14,459.81</td>
+                        </tr>
+                        <tr>
+                            <td>Paid-up Share Capital</td>
+                            <td>5,82,72,870.00</td>
+                            <td>Bank Current Account</td>
+                            <td>4,26,405.46</td>
+                        </tr>
+                        <tr>
+                            <td>Reserve Fund</td>
+                            <td>6,08,57,878.00</td>
+                            <td>Other Bank Balance</td>
+                            <td>36,841.25</td>
+                        </tr>
+                        <tr>
+                            <td>Other Funds</td>
+                            <td>4,04,20,137.06</td>
+                            <td>Shares (Investments)</td>
+                            <td>2,50,01,500.00</td>
+                        </tr>
+                        <tr>
+                            <td>Member Deposits</td>
+                            <td>83,22,18,080.00</td>
+                            <td>District Bank Reserve Fund Investment</td>
+                            <td>20,23,49,797.73</td>
+                        </tr>
+                        <tr>
+                            <td>Bank Borrowings (Cash Credit)</td>
+                            <td>8,29,77,176.79</td>
+                            <td>Member & Staff Loans</td>
+                            <td>88,11,18,448.00</td>
+                        </tr>
+                        <tr>
+                            <td>Other Liabilities</td>
+                            <td>70,91,158.91</td>
+                            <td>Fixed Assets</td>
+                            <td>3,56,293.77</td>
+                        </tr>
+                        <tr class="table-total">
+                            <th>Total</th>
+                            <th>1,07,47,46,141.85</th>
+                            <th>Total</th>
+                            <th>1,07,47,46,141.85</th>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <!-- ========================================================= -->
+            <!-- ================= PROFIT & LOSS ========================= -->
+            <!-- ========================================================= -->
+            <div class="report-section" id="pl">
+                <h3>Profit & Loss Account</h3>
+                <p><strong>For the period 01/04/2024 to 31/03/2025</strong></p>
+
+                <!-- PDF Ref: Pages 24–27 -->
+
+                <table class="report-table">
+                    <thead>
+                        <tr>
+                            <th>Expenditure</th>
+                            <th>Amount (₹)</th>
+                            <th>Income</th>
+                            <th>Amount (₹)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Interest Paid on Deposits</td>
+                            <td>3,86,08,415.00</td>
+                            <td>Interest on Member Loans</td>
+                            <td>7,00,52,827.52</td>
+                        </tr>
+                        <tr>
+                            <td>Interest on Bank Cash Credit</td>
+                            <td>59,78,701.00</td>
+                            <td>Interest on Investments</td>
+                            <td>1,34,39,325.00</td>
+                        </tr>
+                        <tr>
+                            <td>Staff Salaries</td>
+                            <td>69,51,129.00</td>
+                            <td>Bank Dividend</td>
+                            <td>25,00,000.00</td>
+                        </tr>
+                        <tr>
+                            <td>Office Expenses</td>
+                            <td>93,660.00</td>
+                            <td>Other Income</td>
+                            <td>20,020.00</td>
+                        </tr>
+                        <tr class="table-total">
+                            <th>Total Expenditure</th>
+                            <th>8,26,16,163.82</th>
+                            <th>Total Income</th>
+                            <th>8,85,00,256.52</th>
+                        </tr>
+                        <tr class="table-total">
+                            <th colspan="3">Net Profit</th>
+                            <th>58,84,092.70</th>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+        </div>
+    </section>
+
+    <div id="footer"></div>
+
+    <script src="../js/report-tabs.js"></script>
+    <script src="../js/include.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+
+  <script>
+    (function () {
+      const savedLang = localStorage.getItem("siteLanguage");
+
+      if (savedLang) {
+        window.location.replace(`${savedLang}/index.html`);
+        return;
+      }
+
+      const browserLang = navigator.language || navigator.userLanguage;
+
+      if (browserLang && browserLang.startsWith("mr")) {
+        window.location.replace("mr/index.html");
+      } else {
+        window.location.replace("en/index.html");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting…</p>
+</body>
+</html>
